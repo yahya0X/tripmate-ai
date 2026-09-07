@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+*.db
+*.sqlite
+chroma_db/
+vectorstore/
+outputs/
+logs/

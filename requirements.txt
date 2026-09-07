@@ -1,0 +1,30 @@
+# Dependencies will be added during project setup.
+# Backend API
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+
+# LLM and Agent Orchestration
+langgraph
+langchain
+langchain-ollama
+
+# RAG
+chromadb
+sentence-transformers
+
+# Model Context Protocol
+mcp
+
+# Configuration and Validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# Testing
+pytest
+
+# HTTP Client
+httpx
